@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التدريبات</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap">
+  <style>
+    /* ================== Reset & Base ================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(135deg, #dff6f5, #f9f9f9);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px 0;
+      background-color: #1e3a8a;
+      color: white;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .logos {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 5px;
+    }
+    .logos img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .back-btn {
+      position: absolute;
+      left: 20px;
+      background-color: white;
+      color: #1e3a8a;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #1e3a8a;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .trainings-section {
+      margin-top: 40px;
+      margin-bottom: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      background: #ffffffd9;
+      padding: 20px;
+      border-radius: 25px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      width: 90%;
+      max-width: 800px;
+    }
+
+    /* Style for the embedded iframe */
+    .trainings-section iframe {
+      width: 100%;
+      height: 700px; /* You can adjust this height */
+      border: none;
+      border-radius: 15px;
+    }
+
+    footer {
+      padding: 15px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <button class="back-btn" onclick="history.back()">⬅ رجوع</button>
+    <div class="logos">
+      <img src="./images/uni_logo.png" alt="Logo 1">
+      <img src="./images/kolya_logo.png" alt="Logo 2">
+      <img src="./images/dep_logo.png" alt="Logo 3">
+    </div>
+    <span>صفحة التدريبات</span>
+  </header>
+
+  <section class="trainings-section">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd3nvLuPEtogXm1JNE2h6_Zmutx5jGd7jLD0IcRRxFlrOrxqA/viewform?embedded=true" width="640" height="700" frameborder="0" marginheight="0" marginwidth="0" title="نموذج الدورات التدريبية">جارٍ التحميل…</iframe>
+
+  </section>
+
+  <footer>
+    <p>© 2025 جامعة برج العرب التكنولوجية - قسم تكنولوجيا المعلومات</p>
+    <p>تم انشاء هذا الموقع بواسطه Fatma Sabry Abdallah</p>
+  </footer>
+</body>
+</html>
+
+
